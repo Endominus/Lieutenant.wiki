@@ -4,12 +4,12 @@ It's a terminal-based deck builder, organizer, and analyzer for Magic: the Gathe
 
 # Installation Instructions
 
-Go to the [releases page](https://github.com/Endominus/Lieutenant/releases/new) and download the zip file that corresponds to your operating system. Unzip it and run the lieutenant executable in your terminal emulator of choice. Enjoy!
+Go to the [releases page](https://github.com/Endominus/Lieutenant/releases/latest) and download the zip file that corresponds to your operating system. Unzip it and run the lieutenant executable in your terminal emulator of choice. Enjoy! Maybe add the location it's in to your PATH if you want or make an alias for it; if you're installing a terminal-based deck manager off of GitHub, I can assume that you're familiar with the process.
 
 # Why Did You Make This?
 
 You're asking a lot of questions all of a sudden. You a cop?
 
-It was medical, honest. I was suffering from a crippling lack of having developed any Rust applications.
+It was medical, honest. I was suffering from a crippling lack of having developed any Rust applications. It's a disease that's ravaging the software development community.
 
-I wanted to use it. Other sites didn't really fit my needs. I wanted to iterate on my decks more quickly without having to keep separate lists of cards I wanted to use in a spreadsheet, with their possible roles in the deck; I tend to be a pack-rat when it comes to my deckbuilding, adding every card that could be relevant and filtering things down later. This software is optimized for my own deckbuilding style.
+In all seriousness, I wanted to use it. Other sites didn't really fit my needs. I wanted to iterate on my decks more quickly without having to keep separate lists of cards I wanted to use in a spreadsheet, with their possible roles in the deck; I tend to be a pack-rat when it comes to my deckbuilding, adding every card that could be relevant and filtering things down later. This software is optimized for my own deckbuilding style.
