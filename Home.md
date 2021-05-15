@@ -8,8 +8,6 @@ Go to the [releases page](https://github.com/Endominus/Lieutenant/releases/lates
 
 # Why Did You Make This?
 
-You're asking a lot of questions all of a sudden. You a cop?
-
 It was medical, honest. I was suffering from a crippling lack of having developed any Rust applications. It's a disease that's ravaging the software development community.
 
-In all seriousness, I wanted to use it. Other sites didn't really fit my needs. I wanted to iterate on my decks more quickly without having to keep separate lists of cards I wanted to use in a spreadsheet, with their possible roles in the deck; I tend to be a pack-rat when it comes to my deckbuilding, adding every card that could be relevant and filtering things down later. This software is optimized for my own deckbuilding style.
+In all seriousness, I wanted to use it. Other sites didn't really fit my needs. I wanted to iterate on my decks more quickly without having to keep separate lists of cards I wanted to use in a spreadsheet, with their possible roles in the deck; I tend to be a pack-rat when it comes to my deckbuilding, adding every card that could be relevant and filtering things down later. If you have a similar deckbuilding style, this software could be useful to you. If not, then we have no choice but to declare total war upon one another and vie for the other's utter destruction. I look forward to pillaging your cities and salting your fields. 
