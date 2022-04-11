@@ -72,7 +72,3 @@ Every character input into the omnibar makes the program recalculate the cards s
 # Database View Interactions
 
 In Database View, the card list will not be generated until the Enter key is pressed when modifying the omnibar, since otherwise performance would be negatively impacted. If cards are found that match the given filters, focus will shift as normal to the Card List. There is only one currently planned special command for the Database View
-
-## Commands
-
-- `/basics` generates a list of cards common in the given deck's color identity. Note that this command has not been implemented yet; it is coming soon. The list will not be dynamically generated, but based off of the common cards for each color identity on EDHRec.
