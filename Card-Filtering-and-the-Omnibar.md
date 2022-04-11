@@ -40,7 +40,9 @@ Use the below shortcuts to filter the card list.
 - `ci:{COLOR}` filters based on the colors of the card's color identity.
 - `r:{RARITY}` requires that the card's rarity be as given. The accepted values are `c`, `u`, `r`, and `m`.
 - `tag:{TAG_LIST}` requires that the card have exactly the given tag in its tag list. Note that an exact match is required, so the tag `draw` is distinct from the tag `draws`, for example.
- - {TAG_LIST} uses the same boolean logic operators as a {VALUE_LIST}, with one caveat. Searching for a tag assumes that a card does have a tag; therefore, this filter will never normally match on untagged cards. To work around this, iff the tag value consists of just a single negation symbol (for example: `tag:!`), it matches on cards that have not been assigned tags yet.
+  - {TAG_LIST} uses the same boolean logic operators as a {VALUE_LIST}, with one caveat. Searching for a tag assumes that a card does have a tag; therefore, this filter will never normally match on untagged cards. To work around this, iff the tag value consists of just a single negation symbol (for example: `tag:!`), it matches on cards that have not been assigned tags yet.
+- `sort:{SORT_CODE}` overrides the deck's default sort ordering for the duration of this query.
+  - {SORT_CODE} is a plus or minus (for ascending and descending respectively) followed by `name` or `cmc` to sort on those variables.
 
 ### Examples
 
