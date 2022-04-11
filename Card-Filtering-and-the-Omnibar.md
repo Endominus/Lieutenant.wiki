@@ -18,7 +18,6 @@ Use the below shortcuts to filter the card list.
     - `!` represents logical NOT. 
     - You can use parentheses to make the ordering explicit - otherwise, AND takes precedence. 
     - To input a string that includes spaces or other non-alphabetical symbols, please enclose the entire string in quotation marks.
-    - û is not currently allowed, although it's on the internal bug tracker.
 - `te:{VALUE_LIST}` requires that {VALUE_LIST} be part of the card's text. 
 - `ty:{VALUE_LIST}` requires that {VALUE} be part of the card's types.
   - There are several shortcuts for common types:
@@ -33,8 +32,8 @@ Use the below shortcuts to filter the card list.
 - `cmc:{RANGE}` filters based on a card's converted mana cost (aka mana value)
   - {RANGE} can take the form of a number, optionally preceded by a less-than or greater-than sign, or a range. In the case of power and toughness, {RANGE} can also be the `*` symbol.
   - `4` or `<2` or `>5` or `3-6` or `3..6` or `*`
-- `p:{RANGE}` filters based on a card's power
-- `t:{RANGE}` filters based on a card's toughness
+- `po:{RANGE}` filters based on a card's power
+- `to:{RANGE}` filters based on a card's toughness
 - `c:{COLOR}` filters based on the colors of the card's mana value.
  - {COLOR} can be any string formed of the characters `wubrgc`, and the pipe symbol `|`. 
  - Groupings of characters are treated as though connected with logical ANDs, and the pipe symbol is a logical OR.
